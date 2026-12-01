@@ -1,21 +1,13 @@
 :root {
 	/**
-	 * 1. Палитра — имена как в дизайне (переменные Figma).
+	 * Палитра — все цвета дизайна как есть, имена как в дизайне (переменные Figma).
 	 * Формат: --color-<оттенок>-<светлота>, например --color-red-45, --color-gray-60.
+	 * В компонентах и globals.scss используются напрямую.
 	 */
 	--color-white: #ffffff;
 	--color-black: #000000;
 
-	/**
-	 * 2. Роли — алиасы на палитру. Используются в globals.scss.
-	 */
-	--color-bg: var(--color-white);
-	--color-text: var(--color-black);
-	--color-heading: var(--color-black);
-	--color-accent: var(--color-black);
-	--color-border: var(--color-black);
-
-	--border: var(--border-width-s) solid var(--color-border);
+	--border: var(--border-width-s) solid var(--color-black);
 
 	--border-width-xl: 6px;
 	--border-width-l: 4px;
@@ -36,6 +28,7 @@
 		$container-laptop-width
 	)};
 	--container-padding-x: 16px;
+	--container-full-padding-x: #{fluid(40, 20)};
 
 	--section-padding-y: #{fluid(75, 40)};
 	--field-padding-x: #{fluid-to-laptop(20, 16)};

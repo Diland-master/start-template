@@ -10,8 +10,8 @@ body {
 	display: flex;
 	flex-direction: column;
 	font-family: var(--font-family-base);
-	color: var(--color-text);
-	background-color: var(--color-bg);
+	color: var(--color-black);
+	background-color: var(--color-white);
 }
 
 main {
@@ -30,7 +30,7 @@ h5,
 .h5,
 h6,
 .h6 {
-	color: var(--color-heading);
+	color: var(--color-black);
 }
 
 h1,
@@ -89,7 +89,7 @@ a {
 	color: inherit;
 
 	@include hover {
-		color: var(--color-accent);
+		color: var(--color-black);
 	}
 
 	&[class] {
